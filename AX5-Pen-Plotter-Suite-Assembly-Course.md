@@ -1,11 +1,10 @@
 ![1](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/fad4fbe4-b803-4c93-ab0d-a7ec264bf195)
 
-
 Before assembly, please count the number of parts and components, and do not tighten the screws too tightly during assembly, because they need to be corrected at any time. The screws on the acrylic plate should not be too tight to prevent the plate from breaking. The coated yellow paper on acrylic can be removed before assembly, and the board will be stronger without removal. Do not cut off the excess synchronous belt until the test is normal
 
 # Part detail information 
 
-### (1) Machine frame
+## (1) Machine frame
 
 6mm polished rods 345mm = 2 PCS
 
@@ -35,7 +34,7 @@ Linear guide assembly = 1 PCS
 
 Double-sided tape = 4 PCS
 
-### (2) Electrical control
+## (2) Electrical control
 
 42 Stepper motor = 2 PCS
 
@@ -47,7 +46,7 @@ Power supply = 1 PCS
 
 USB cable = 1 PCS
 
-### (3) List of screws
+## (3) List of screws
 
 M2 × 6 cross screws=4 PCS (sliding table)
 
@@ -89,7 +88,7 @@ M4 aluminum profile nut=8 PCS
 
 φ4MM × 4.5 Plastic column=8 PCS
 
-### (4) Base accessories
+## (4) Base accessories
 
 Metal paper clip = 1 PCS
 
