@@ -178,7 +178,10 @@ M4 hex nut = 2 PCS
 ![73](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/02698d38-9a23-41d3-af52-994981ffb688)
 ![74](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/b6b60a77-f465-434b-bf7a-8c8a7ad9456e)
 ![75](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/a6b93f0e-8c30-4724-aa12-7f6d7292903c)
-![76](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/f9beb766-a2d0-4880-9564-cfbc580105d1)
+![76](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/28d23897-74a0-48b8-a806-83db3aabf4ee)
+
+Insert the USB cable, install GRBL software candle 0.9, open the software, first install the white rocker arm on the steering gear, gently press it in, do not screw, then press the software spindle switch several times, rocker arm will swing up and down, then let the rocker arm in the lower position, then pull out the rocker arm, re-level, then press the spindle a few times. Switch to ensure that the position is correct, tighten the M2 * 4 tapping screw (the shortest one in the package).
+
 ![76a](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/8053c5ef-7e38-4cac-ab18-bab35f694373)
 ![77](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/ccc1f409-4148-4b20-90ab-baf222117ac8)
 ![78](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/57273392-b5e2-4729-80e4-e14613c05802)
