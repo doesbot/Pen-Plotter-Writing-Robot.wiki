@@ -167,7 +167,13 @@ M4 hex nut = 2 PCS
 ![63](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/651bb15b-65fe-4b9d-8ea1-da6b0abff909)
 ![64](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/38084def-ae14-4fbe-90a0-be7e2a7450b7)
 ![65](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/ac954399-0d25-48b7-be22-f1e6e1a7308b)
+
+The wiring of the integrated control board is as follows:
+
 ![65a](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/1c758b88-3c37-430d-aa47-a89a9c952523)
+
+First, plug 2 stepper motor wires. The long one goes through the hole of the acrylic plate, crosses the line from the side of the aluminum profile, and then connects the three lines of the steering gear to the corresponding interfaces. Please refer to the characters with labels on the line. The corresponding characters of the professional controller are+, - and S. Then plug in the XY stepping motor plug wires respectively. The short one is X, and the long one is Y. Make sure that the color directions of the X and Y plug wires are the same. The default arrangement is red, blue, green and black from left to right. If the XY direction of the running test is opposite, the XY axis stepping motor plug wires can be inserted in a different direction, that is, the two lines are arranged in black, green, blue and red. If you need to define your own direction, change it yourself.
+
 ![66](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/4df521b2-30f8-46f8-ab62-b6f3517c6623)
 ![67](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/4732bb73-d16a-4a34-8694-40bf24b5183c)
 ![68](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/c8142477-0ed4-486b-843b-624ab7fc433d)
