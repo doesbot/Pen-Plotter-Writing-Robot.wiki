@@ -172,7 +172,7 @@ M4 hex nut = 2 PCS
 ![67](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/4732bb73-d16a-4a34-8694-40bf24b5183c)
 ![68](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/c8142477-0ed4-486b-843b-624ab7fc433d)
 ![69](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/4f3ba3c6-2738-4062-befe-ce87f3745678)
-![70](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/3871cbc3-823d-4942-a0d6-ad94adb9837d)
+![70](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/97d96116-c0ed-40dd-a7bf-f8895c3abf46)
 ![71](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/93130077-2ed0-4c8e-8d32-1a246b7028d4)
 ![72](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/27c3ecb9-902a-4fce-9eb0-9e8bd313834a)
 ![73](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/02698d38-9a23-41d3-af52-994981ffb688)
