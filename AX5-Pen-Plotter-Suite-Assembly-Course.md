@@ -1,3 +1,6 @@
+![1](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/fad4fbe4-b803-4c93-ab0d-a7ec264bf195)
+
+
 Before assembly, please count the number of parts and components, and do not tighten the screws too tightly during assembly, because they need to be corrected at any time. The screws on the acrylic plate should not be too tight to prevent the plate from breaking. The coated yellow paper on acrylic can be removed before assembly, and the board will be stronger without removal. Do not cut off the excess synchronous belt until the test is normal
 
 # Part detail information 
