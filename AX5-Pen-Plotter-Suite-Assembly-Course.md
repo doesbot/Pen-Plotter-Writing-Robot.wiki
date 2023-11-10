@@ -189,3 +189,12 @@ M4 hex nut = 2 PCS
 ![85](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/a44176f3-e5c5-44df-b6a8-b6b3da57782b)
 ![91](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/fff4dba5-5797-4b13-9c6d-8f7d63048d29)
 ![92](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/22b12950-8ea1-4594-bf48-ecf70a7117bf)
+
+At this point, the assembly of our writing machine is declared complete. With a pen inserted, you can open your writing machine. Refer to our AX Writer Software Use Tutorial for related software tutorials.
+
+Tip for installing a pen: First, lower the pen holder to the lowest position, then loosen the pen holder screw, place the pen, and slowly tighten the screw until there is a little gap between the pen and the pen holder (the pen can move up and down on the pen holder). Then, let the pen tip come into contact with the paper, and move the pen holder up about 2mm along the guide rail. Then, tighten the screw by hand to integrate the pen and the pen holder. The purpose of the above is to ensure that there is still a gap between the servo arm and the bottom of the pen holder when the pen tip is at the lowest position on the paper surface.
+
+Requirements for pens: We recommend that pens used in writing machines weigh over 20g. Unlike handwriting, pens rely on gravity to complete writing. If the gravity is insufficient, it can cause defects such as missing strokes. If the pen does not fall smoothly, users can add heavy objects or rubber bands to the pen holder to improve force.
+
+Paper placement technique: We require a flat tabletop for paper placement. It is recommended to place about 5 more sheets of paper under the writing paper. Secure the paper with a press block to ensure that it does not move while writing.
+
