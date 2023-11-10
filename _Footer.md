@@ -1,0 +1,1 @@
+All Rights Reserved © 2018-2023, Doesbot, Inc.
