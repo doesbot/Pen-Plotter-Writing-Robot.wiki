@@ -196,7 +196,7 @@ Insert the USB cable, install GRBL software candle 0.9, open the software, first
 ![81](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/56c87d19-b04b-4fe5-8775-f2a4b4b6ec86)
 ![82](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/252f4231-36c0-4387-a193-0a7b5bbfe52b)
 ![85](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/a44176f3-e5c5-44df-b6a8-b6b3da57782b)
-![91](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/fff4dba5-5797-4b13-9c6d-8f7d63048d29)
+![91](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/85ec661f-5366-4082-8c6d-65486dba1bd0)
 ![92](https://github.com/doesbot/Pen-Plotter-Writing-Robot/assets/150427119/22b12950-8ea1-4594-bf48-ecf70a7117bf)
 
 At this point, the assembly of our writing machine is declared complete. With a pen inserted, you can open your writing machine. Refer to our AX Writer Software Use Tutorial for related software tutorials.
